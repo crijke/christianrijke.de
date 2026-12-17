@@ -9,26 +9,12 @@ export interface Role {
 /** Roles, newest first. */
 export const roles: Role[] = [
   {
-    start: 2026,
-    organisation: 'Netzwerk Solidarische Landwirtschaft',
-    title: 'Full-Stack Engineer',
-    summary:
-      'Modernised the Ernte Teilen platform: the Node.js backend moved to TypeScript and Kysely, and the frontend was relaunched in SvelteKit with its own component library and a new map.',
-  },
-  {
     start: 2023,
     end: 2026,
     organisation: 'Haufe · Lexware Office',
     title: 'Senior Frontend Platform Engineer',
     summary:
       'Designed and drove the move from separate SPAs to micro-frontends with a shared app shell, served from AWS. Also the design system, accessibility, frontend standards and AI-assisted coding for the feature teams.',
-  },
-  {
-    start: 2023,
-    organisation: 'Netzwerk Solidarische Landwirtschaft',
-    title: 'Full-Stack Engineer',
-    summary:
-      'An API that feeds farm data from Ernte Teilen into the Netzwerk’s website, so members maintain their own records, plus email campaigns and content moderation tools.',
   },
   {
     start: 2021,
@@ -45,14 +31,6 @@ export const roles: Role[] = [
     title: 'Frontend Architect & Engineer',
     summary:
       'Frontend architecture and the API contract with the backend team for EDEKA’s assortment planning application; relaunch of the Basler Versicherungen corporate websites.',
-  },
-  {
-    start: 2019,
-    end: 2020,
-    organisation: 'Datenguide',
-    title: 'Full-Stack Engineer',
-    summary:
-      'GraphQL and REST APIs in Node.js for official statistics, a React query UI and the project website.',
   },
   {
     start: 2019,
@@ -76,13 +54,6 @@ export const roles: Role[] = [
     title: 'Frontend Engineer',
     summary:
       'React platform and design system for a major German airline, integrated into Adobe Experience Manager.',
-  },
-  {
-    start: 2017,
-    organisation: 'Lautsprecher Teufel',
-    title: 'Full-Stack Engineer',
-    summary:
-      'Test automation DSL for QA on top of the device APIs, and REST APIs for low-level hardware features.',
   },
   {
     start: 2016,
