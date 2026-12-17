@@ -9,19 +9,26 @@ export interface Role {
 /** Roles, newest first. */
 export const roles: Role[] = [
   {
+    start: 2026,
+    organisation: 'Netzwerk Solidarische Landwirtschaft',
+    title: 'Full-Stack Engineer',
+    summary:
+      'Modernised the Ernte Teilen platform: the Node.js backend moved to TypeScript and Kysely, and the frontend was relaunched in SvelteKit with its own component library and a new map.',
+  },
+  {
     start: 2023,
     end: 2026,
     organisation: 'Haufe · Lexware Office',
-    title: 'Senior Frontend Engineer',
+    title: 'Senior Frontend Platform Engineer',
     summary:
-      'Frontend platform team: design system, micro-frontend architecture with a shared app shell, frontend standards, and agentic coding workflows across engineering.',
+      'Designed and drove the move from separate SPAs to micro-frontends with a shared app shell, served from AWS. Also the design system, accessibility, frontend standards and AI-assisted coding for the feature teams.',
   },
   {
     start: 2023,
     organisation: 'Netzwerk Solidarische Landwirtschaft',
     title: 'Full-Stack Engineer',
     summary:
-      'New React frontend for Ernte Teilen, plus a Node.js and Express API for email campaigns and user account management.',
+      'An API that feeds farm data from Ernte Teilen into the Netzwerk’s website, so members maintain their own records, plus email campaigns and content moderation tools.',
   },
   {
     start: 2021,
@@ -29,7 +36,7 @@ export const roles: Role[] = [
     organisation: 'Scout24',
     title: 'Full-Stack Engineer',
     summary:
-      'Account migration SPA, Spring Boot services that migrated all user accounts to the company-wide Okta platform, API usage reporting and a self-service portal for B2B customers.',
+      'Part of the team that introduced Okta company-wide, including the AWS Lambda migration of over a million user accounts. Also API usage reporting, a self-service portal and an account migration app for B2B customers.',
   },
   {
     start: 2020,

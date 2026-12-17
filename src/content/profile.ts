@@ -10,7 +10,7 @@ export const profile = {
   email: 'hello@christianrijke.de',
   url: 'https://christianrijke.de',
   description:
-    'Software engineer in Berlin. Twenty years of building software, most of it for the web: TypeScript, React, Node.js, APIs and SQL, frontend architecture and design systems.',
+    'Full-stack software engineer in Berlin. Twenty years of building software, most of it for the web: TypeScript, React, Node.js, APIs, SQL and AWS.',
   links: {
     github: { label: 'GitHub', href: 'https://github.com/crijke' },
     linkedin: { label: 'LinkedIn', href: 'https://www.linkedin.com/in/christian-rijke/' },
